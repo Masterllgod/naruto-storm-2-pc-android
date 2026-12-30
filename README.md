@@ -28,23 +28,16 @@
 
 ## O launcher
 
-<table>
-  <tr>
-    <td width="42%"><img src="imagens/launcher.jpg" alt="Launcher da versão 2.0"></td>
-    <td valign="top">
-      <h3>Tudo num lugar só</h3>
-      <ul>
-        <li>Você escolhe a pasta do jogo</li>
-        <li>30 ou 60 FPS, com opção de gerar quadros</li>
-        <li>Resolução e qualidade ajustáveis</li>
-        <li>Tela larga</li>
-        <li>Mods e tradução para português do Brasil</li>
-        <li>Online Battle com a conta do Shadow Hub</li>
-        <li>Dois controles na luta local, reconhecidos sozinhos</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="imagens/launcher.jpg" alt="Launcher da versão 2.0" width="340">
+</p>
+
+- Você escolhe a pasta do jogo
+- 30 ou 60 FPS, com opção de gerar quadros
+- Resolução e qualidade ajustáveis, com tela larga
+- Mods e tradução para português do Brasil
+- Dois controles na luta local, reconhecidos sozinhos
+- Online Battle com a conta do Shadow Hub
 
 ## Controles na tela
 
@@ -56,12 +49,17 @@ Além do estilo Naruto, dá para escolher PS4, Xbox One, Switch ou PPSSPP.
 
 ## Como funciona
 
-| | |
+| Parte | Como é |
 |---|---|
 | **Processador** | Ferramenta criada pelo Shadow, que converte de x86 para ARM64 |
 | **Gráficos** | shadowRender, que leva os gráficos para Vulkan |
 | **Sistema** | Android 10 ou mais novo, 64 bits |
-| **Conta** | Não precisa para baixar a 2.0. Só o online usa conta |
+
+## Sem DRM
+
+O app não tem nenhuma trava. Você pode passar o APK para os amigos: quem receber instala e joga offline normalmente, sem conta e sem internet.
+
+Só o online pede uma conta do Shadow Hub.
 
 ## Nada do jogo está aqui
 
