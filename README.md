@@ -21,6 +21,8 @@
 > - Nenhum link para baixar o jogo
 >
 > **O jogo também não vem no app 2.0.** Sem a sua própria cópia de PC, o jogo não abre.
+>
+> **Nenhum código-fonte do jogo foi usado.** O app é feito com uma ferramenta criada pelo Shadow, que converte o programa de PC de x86 para ARM64 e leva os gráficos para Vulkan.
 
 ## O jogo no celular
 

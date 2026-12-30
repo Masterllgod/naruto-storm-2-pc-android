@@ -24,7 +24,9 @@ Copyright (c) 2026 SHADOWll. Todos os direitos reservados.
 
 5. O jogo original
    O jogo não é fornecido. Este GitHub não contém nada do jogo original: nenhum
-   código, nenhum arquivo e nenhum link para baixar o jogo. A partir da versão
+   código, nenhum arquivo e nenhum link para baixar o jogo. Nenhum código-fonte
+   do jogo foi usado: o app é feito com uma ferramenta criada pelo Shadow, que
+   converte o programa de PC de x86 para ARM64. A partir da versão
    2.0, o app não traz nem baixa o jogo: cada pessoa usa a sua própria cópia de
    PC. O jogo, os personagens e as marcas pertencem aos seus donos.
 
