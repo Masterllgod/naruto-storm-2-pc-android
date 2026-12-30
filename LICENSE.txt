@@ -23,9 +23,10 @@ Copyright (c) 2026 SHADOWll. Todos os direitos reservados.
    - Apresentar o projeto como seu ou usar o nome Shadow sem autorização.
 
 5. O jogo original
-   O jogo não é fornecido. Este GitHub não contém código nem arquivos do jogo
-   original, e o app não traz nem baixa o jogo: cada pessoa usa a sua própria
-   cópia de PC. O jogo, os personagens e as marcas pertencem aos seus donos.
+   O jogo não é fornecido. Este GitHub não contém nada do jogo original: nenhum
+   código, nenhum arquivo e nenhum link para baixar o jogo. A partir da versão
+   2.0, o app não traz nem baixa o jogo: cada pessoa usa a sua própria cópia de
+   PC. O jogo, os personagens e as marcas pertencem aos seus donos.
 
 6. Componentes de terceiros
    O app, inclusive o shadowRender, usa alguns componentes de outros autores.

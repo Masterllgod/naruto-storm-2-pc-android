@@ -13,6 +13,15 @@
   <b>Versão 2.0 em breve no <a href="https://shadow-hub.shadow-hub-servidor.workers.dev/app">Shadow Hub</a></b>
 </p>
 
+> [!IMPORTANT]
+> **Não existe nada do jogo original neste GitHub.**
+>
+> - Nenhum código do jogo
+> - Nenhum arquivo do jogo: nem personagens, nem fases, nem músicas, nem vídeos
+> - Nenhum link para baixar o jogo
+>
+> **O jogo também não vem no app 2.0.** Sem a sua própria cópia de PC, o jogo não abre.
+
 ## O jogo no celular
 
 <table>
@@ -61,15 +70,17 @@ O app não tem nenhuma trava. Você pode passar o APK para os amigos: quem receb
 
 Só o online pede uma conta do Shadow Hub.
 
-## Nada do jogo está aqui
+## O que você precisa
 
-Este GitHub não contém código nem arquivos do jogo original, e o app não traz nem baixa o jogo. As imagens só mostram o projeto funcionando.
+A **sua própria cópia de PC** do jogo. O app 2.0 não traz nem baixa o jogo: ele lê os arquivos da pasta que você escolher.
 
-Você precisa da **sua própria cópia de PC**. No app, toque em **Escolher a pasta** e abra a pasta que tem o `NSUNS2.exe`.
+No app, toque em **Escolher a pasta** e abra a pasta que tem o `NSUNS2.exe`.
 
 ## Licença
 
 Código fechado, sob a [Licença Shadow](LICENSE.txt). O código fonte não é publicado.
+
+Aqui ficam só este texto, a licença e as imagens, que servem para mostrar o projeto funcionando.
 
 ## Aviso
 
