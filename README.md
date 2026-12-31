@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Versão 2.0 em breve no <a href="https://shadow-hub.shadow-hub-servidor.workers.dev/app">Shadow Hub</a></b>
+  <b>Baixe a versão 2.0 no <a href="https://shadow-hub.shadow-hub-servidor.workers.dev/app">Shadow Hub</a>, sem precisar de conta</b>
 </p>
 
 > [!IMPORTANT]
